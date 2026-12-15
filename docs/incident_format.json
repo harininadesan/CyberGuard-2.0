@@ -1,0 +1,14 @@
+{
+  "incident_id": "EXAMPLE-INCIDENT-001",
+  "title": "Repeated authentication failures (synthetic example)",
+  "description": "Synthetic, evidence-grounded example only. The linked pattern may warrant review; it does not confirm a successful intrusion. Incident status is open/investigating/resolved/closed; severity is low/medium/high/critical/unknown. investigation_notes is an append-only serialized array and existing notes must not be silently overwritten or deleted.",
+  "severity": "medium",
+  "status": "open",
+  "assigned_to": null,
+  "related_alert_ids": [
+    "EXAMPLE-ALERT-001"
+  ],
+  "created_at": "2025-01-15T10:32:00Z",
+  "updated_at": "2025-01-15T10:32:00Z",
+  "investigation_notes": []
+}

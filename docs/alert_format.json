@@ -1,0 +1,30 @@
+{
+  "alert_id": "EXAMPLE-ALERT-001",
+  "timestamp": "2025-01-15T10:30:00Z",
+  "source": "synthetic_example_only",
+  "source_ip": "192.0.2.10",
+  "destination_ip": "198.51.100.25",
+  "detection_type": "rule_based",
+  "attack_type": "unknown",
+  "severity": "low",
+  "confidence": null,
+  "risk_score": null,
+  "evidence": [
+    {
+      "evidence_id": "EXAMPLE-EVIDENCE-001",
+      "source_record_id": "EXAMPLE-LOG-001",
+      "observed_at": "2025-01-15T10:29:30Z",
+      "summary": "Synthetic observed fact: repeated failed sign-in records in a short interval.",
+      "supports": "Repeated-failure pattern only; this evidence does not establish a successful compromise. GenAI interpretations must remain separate and must not overwrite this observed evidence."
+    }
+  ],
+  "detection_methods": [
+    {
+      "method": "rule_based",
+      "reference": "illustrative_only"
+    }
+  ],
+  "mitre_techniques": [],
+  "genai_interpretations": [],
+  "investigation_status": "not_started"
+}
