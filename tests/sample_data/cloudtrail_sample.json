@@ -1,0 +1,32 @@
+
+{
+  "Records": [
+    {
+      "eventTime": "2026-12-16T10:30:00Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "ap-south-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "test-user",
+        "accountId": "123456789012"
+      },
+      "userAgent": "Mozilla/5.0",
+      "eventID": "sample-event-001"
+    },
+    {
+      "eventTime": "2026-12-16T10:35:00Z",
+      "eventName": "CreateUser",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "ap-south-1",
+      "sourceIPAddress": "192.0.2.20",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "admin-user",
+        "accountId": "123456789012"
+      },
+      "eventID": "sample-event-002"
+    }
+  ]
+}
